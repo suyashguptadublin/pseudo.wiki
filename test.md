@@ -1,3 +1,9 @@
+
+
+
+
+
+
 def generate_table_record_sql(row):
     table_name = row['Table Name']
     column_def = row['Column Name']
